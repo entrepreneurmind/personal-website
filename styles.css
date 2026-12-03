@@ -262,7 +262,8 @@ body[data-scrolled="true"] .nav-pill{box-shadow:inset 0 1px 0 rgba(255,255,255,.
 .ba p{margin:0;font-size:15.5px;color:var(--body)}
 @media (max-width:760px){.ba{grid-template-columns:1fr}}
 
-.nots{margin-top:var(--s12);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);padding-top:var(--s8);border-top:1px solid var(--line)}
+.nots{margin-top:var(--s12);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px);padding-top:var(--s8);border-top:1px solid var(--line);align-items:start}
+@media (min-width:861px){.nots>div:first-child{position:sticky;top:112px}}
 .nots h3{margin:0;font:500 clamp(22px,2.3vw,30px)/1.2 var(--serif)}
 .nots ul{display:grid;gap:var(--s3);margin:0;padding:0;list-style:none}
 .nots li{display:grid;grid-template-columns:auto 1fr;gap:var(--s4);font-size:15.5px;color:var(--body)}
@@ -284,10 +285,13 @@ body[data-scrolled="true"] .nav-pill{box-shadow:inset 0 1px 0 rgba(255,255,255,.
 .price.is-featured:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(120% 90% at 85% 0,var(--glow-a),transparent 62%)}
 .price>*{position:relative;z-index:1}
 .price h4{margin:0;font:700 17px/1.25 var(--sans)}
+.price:has(.is-text) h4{font:500 clamp(23px,2.2vw,28px)/1.2 var(--serif);letter-spacing:-.01em}
 .pill{justify-self:start;padding:5px 11px;border-radius:var(--r-pill);background:var(--tint);color:var(--brand);font:600 12px/1.3 var(--sans)}
 .amount{font:600 clamp(32px,3.4vw,44px)/1 var(--serif);letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:'lnum' 1,'tnum' 1}
-.amount.is-text{font-size:clamp(23px,2.1vw,27px)}
+.amount.is-text{font:600 11px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--brand);
+  justify-self:start;align-self:start;padding:6px 12px;border-radius:var(--r-pill);background:var(--tint)}
 .period{margin:calc(-1 * var(--s3)) 0 0;font-size:14px;color:var(--note)}
+.price:has(.is-text) .period{margin-top:calc(-1 * var(--s2))}
 .outcome{margin:0;padding:var(--s4) var(--s5);border-radius:var(--r-control);background:var(--bg);font-size:15px;color:var(--body)}
 .outcome b{display:block;margin-bottom:4px;font:700 11px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brand)}
 .price ul{display:grid;gap:var(--s4);margin:0;padding:var(--s4) 0 0;list-style:none;border-top:1px solid var(--line)}
