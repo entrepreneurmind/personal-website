@@ -223,7 +223,14 @@ body[data-scrolled="true"] .nav-pill{box-shadow:inset 0 1px 0 rgba(255,255,255,.
   --text:#fff;--body:rgba(255,255,255,.74);--muted:rgba(255,255,255,.52);--note:rgba(255,255,255,.7);
   --line:rgba(255,255,255,.14);--line-strong:rgba(255,255,255,.22);--surface:#0f0e1a;--tint:#1a1740;
   --brand:#d9b8ff;--gradient-text:linear-gradient(100deg,#b3a6ff 0%,#d9b8ff 40%,#ff6fb4 100%)}
-.ink:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(85% 95% at 78% 10%,rgba(196,42,134,.5),transparent 58%),radial-gradient(75% 85% at 10% 92%,rgba(91,75,208,.5),transparent 58%)}
+.ink:before{content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(85% 95% at 78% 10%,rgba(196,42,134,.5),transparent 58%),radial-gradient(75% 85% at 10% 92%,rgba(91,75,208,.5),transparent 58%);
+  -webkit-mask:linear-gradient(to bottom,transparent 0,#000 clamp(80px,14%,170px),#000 calc(100% - clamp(90px,16%,190px)),transparent 100%);
+  mask:linear-gradient(to bottom,transparent 0,#000 clamp(80px,14%,170px),#000 calc(100% - clamp(90px,16%,190px)),transparent 100%)}
+/* CTA-Band und Vortraege liegen in einem gemeinsamen dunklen Kapitel, damit zwischen
+   ihnen keine zweite Verlaufskante entsteht. Ein Verlauf ueber die ganze Hoehe. */
+.ink-chapter:before{background:radial-gradient(1100px 860px at 82% 7%,rgba(196,42,134,.46),transparent 64%),radial-gradient(1000px 800px at 4% 95%,rgba(91,75,208,.46),transparent 64%)}
+.ink-chapter .band,.ink-chapter .section{background:none}
 .ink .eyebrow{color:#d9b8ff;border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.05)}
 .ink .eyebrow .num,.ink .mono,.ink .note{color:rgba(255,255,255,.5)}
 .ink .lede{color:rgba(255,255,255,.75)}
@@ -295,6 +302,12 @@ body[data-scrolled="true"] .nav-pill{box-shadow:inset 0 1px 0 rgba(255,255,255,.
 .tier{margin-top:var(--s16)}
 .tier:first-of-type{margin-top:0}
 .tier-head{display:grid;gap:var(--s4);max-width:72ch;margin-bottom:var(--s8)}
+.tier-partner{position:relative}
+.tier-partner .tier-head{padding-right:265px}
+.tier-logo{position:absolute;top:5px;right:0;width:auto;height:22px}
+.tier-logo.on-dark,[data-theme="dark"] .tier-logo.on-light{display:none}
+[data-theme="dark"] .tier-logo.on-dark{display:block}
+@media (max-width:620px){.tier-partner .tier-head{padding-right:0;padding-top:44px}.tier-logo{height:17px}}
 .tier-head h3{margin:0;font:500 clamp(26px,2.9vw,38px)/1.14 var(--serif);letter-spacing:-.012em}
 .tier-head p{margin:0;color:var(--body);font-size:16px}
 .pkgs{display:grid;gap:var(--s5)}
