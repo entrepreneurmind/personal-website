@@ -87,6 +87,25 @@
     targets.forEach((t) => spy.observe(t.el));
   }
 
+  // ---------- Podcast: der Spotify-Player kommt erst auf Klick ----------
+  // Bis dahin laedt die Seite nichts von Spotify. Ohne dieses Skript bleibt die
+  // Flaeche ein gewoehnlicher Link auf die Show, die neueste Folge inklusive.
+  document.querySelectorAll('a[data-embed]').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+      e.preventDefault();
+      const frame = document.createElement('iframe');
+      frame.className = 'pod-embed';
+      frame.src = link.dataset.embed;
+      frame.title = link.dataset.embedTitle || 'Podcast-Player';
+      frame.height = '352';
+      frame.allow = 'autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture';
+      frame.loading = 'lazy';
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      link.replaceWith(frame);
+    });
+  });
+
   // ---------- Cursor: weiches Licht auf Karten, Halo im CTA-Band mit leichtem Nachlauf ----------
   if (fine.matches && !reduced.matches) {
     document.querySelectorAll('.scope article, .price').forEach((card) => {
