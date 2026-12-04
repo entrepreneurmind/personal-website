@@ -201,8 +201,6 @@ body[data-scrolled="true"] .nav-pill{box-shadow:inset 0 1px 0 rgba(255,255,255,.
 .stations img.brand-color{filter:none}
 @media (max-width:640px){.toolband-inner{grid-template-columns:1fr;gap:var(--s4)}}
 
-/* ---------- Kennzahlen ---------- */
-@media (max-width:760px){
 /* ---------- Ink-Flaechen ---------- */
 .ink{position:relative;background:#06070e;color:#fff;isolation:isolate;overflow:clip;
   --text:#fff;--body:rgba(255,255,255,.74);--muted:rgba(255,255,255,.52);--note:rgba(255,255,255,.7);
