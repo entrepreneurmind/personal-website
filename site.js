@@ -1,177 +1,130 @@
-// Motion und Interaktion der Startseite. Ohne dieses Skript ist die Seite vollstaendig
-// lesbar: der Ruhe-Zustand im Markup ist die fertige Ansicht (--p:1, --step:4).
-// Jede Bewegung laeuft nur, solange ihr Element sichtbar ist, nie bei reduced motion.
+// Motion und Interaktion der Angebotsseite.
+// Grundsatz wie bisher: Der Ruhe-Zustand im Markup ist die fertige Ansicht. Ohne dieses
+// Skript, ohne JavaScript und bei prefers-reduced-motion ist die Seite vollstaendig
+// lesbar. Jede Bewegung laeuft nur, solange ihr Element sichtbar und der Tab aktiv ist.
 (() => {
-  const root = document.documentElement;
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  // Pinning nur, wenn die gepinnte Szene wirklich in den Viewport passt.
-  const roomy = matchMedia('(min-width: 861px) and (min-height: 600px)');
-  const clamp = (v) => Math.max(0, Math.min(1, v));
+  const fine = matchMedia('(hover: hover) and (pointer: fine)');
 
-  // ---------- Gepinnte Szenen: Scroll-Fortschritt als Custom Property ----------
-  const scenes = [
-    { el: document.querySelector('.hero-track'), prop: '--p', scale: 1 }
-  ].filter((s) => s.el);
-  let frame;
-
-  function progress(el) {
-    const rect = el.getBoundingClientRect();
-    const distance = el.offsetHeight - innerHeight;
-    return clamp(-rect.top / Math.max(1, distance));
-  }
-  function update() {
-    frame = undefined;
-    for (const s of scenes) {
-      if (!s.pinned || !s.visible) continue;
-      const value = progress(s.el) * s.scale;
-      s.el.style.setProperty(s.prop, value.toFixed(4));
+  // ---------- Sektionen treten beim Hereinscrollen ein, einmal, dann bleiben sie ----------
+  // Verstecken darf erst gelten, wenn dieses Skript wirklich laeuft: die Klasse
+  // .reveal-ready wird hier gesetzt, nicht im Head. Faellt site.js aus, bleibt alles sichtbar.
+  // Bewusst kein IntersectionObserver: die Messung per Rechteck im ohnehin vorhandenen
+  // Scroll-Handler ist deterministisch und hat im Test zuverlaessig ausgeloest.
+  let pending = [...document.querySelectorAll('.reveal')];
+  const revealAll = () => {
+    pending.forEach((el) => el.classList.add('in'));
+    pending = [];
+  };
+  if (pending.length) {
+    if (reduced.matches) {
+      revealAll();
+    } else {
+      document.documentElement.classList.add('reveal-ready');
     }
   }
-  function request() {
-    if (frame === undefined) frame = requestAnimationFrame(update);
-  }
-  function syncPinning() {
-    const pin = roomy.matches && !reduced.matches;
-    for (const s of scenes) {
-      s.pinned = pin;
-      s.el.classList.toggle('is-pinned', pin);
-      if (!pin) s.el.style.removeProperty(s.prop);
-    }
-    request();
-  }
-  const sceneObserver = new IntersectionObserver((entries) => {
-    for (const entry of entries) {
-      const s = scenes.find((x) => x.el === entry.target);
-      if (s) s.visible = entry.isIntersecting;
-    }
-    request();
-  });
-  scenes.forEach((s) => sceneObserver.observe(s.el));
-  addEventListener('scroll', request, { passive: true });
-  addEventListener('resize', request, { passive: true });
-  roomy.addEventListener('change', syncPinning);
-  reduced.addEventListener('change', syncPinning);
-  syncPinning();
-
-  // ---------- Mehr erfahren: Sprunglinks auf AgentOS oder Projekte klappen den Bereich auf ----------
-  const more = document.querySelector('details.more');
-  function openForHash() {
-    const target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (more && target && more.contains(target) && !more.open) {
-      more.open = true;
-      target.scrollIntoView();
-    }
-  }
-  addEventListener('hashchange', openForHash);
-  openForHash();
-
-  // ---------- AgentOS: Klick auf eine Phase hebt sie hervor, Ruhe-Zustand ist die letzte Phase ----------
-  const phases = [...document.querySelectorAll('.os-phases li')];
-  function setPhase(step) {
-    const active = Math.min(phases.length - 1, Math.floor(step));
-    phases.forEach((li, i) => {
-      li.classList.toggle('active', i === active);
-      li.querySelector('button').setAttribute('aria-current', i === active ? 'step' : 'false');
+  function checkReveals() {
+    if (!pending.length) return;
+    const limit = innerHeight * 0.92;
+    pending = pending.filter((el) => {
+      const r = el.getBoundingClientRect();
+      if (r.top < limit && r.bottom > 0) { el.classList.add('in'); return false; }
+      return true;
     });
   }
-  phases.forEach((li, i) => li.querySelector('button').addEventListener('click', () => setPhase(i)));
-  if (phases.length) setPhase(phases.length - 1);
 
-  // ---------- Ambient: Band und Puls laufen nur sichtbar ----------
+  // ---------- Ambient: das Band laeuft nur, solange es sichtbar ist ----------
   const ambient = [...document.querySelectorAll('[data-ambient]')];
-  const ambientObserver = new IntersectionObserver((entries) => {
-    for (const entry of entries) entry.target.dataset.running = String(entry.isIntersecting && !document.hidden);
-  });
-  ambient.forEach((el) => ambientObserver.observe(el));
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) ambient.forEach((el) => { el.dataset.running = 'false'; });
-  });
-
-  // ---------- Skizzen: einmal aufbauen, dann stehen lassen ----------
-  const buildObserver = new IntersectionObserver((entries) => {
-    for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      entry.target.classList.add('is-built');
-      buildObserver.unobserve(entry.target);
-    }
-  }, { threshold: 0.45 });
-  document.querySelectorAll('[data-build]').forEach((el) => buildObserver.observe(el));
-
-  // ---------- Projekte: Tabs mit Autoplay, Tastatur und Hover pausieren ----------
-  const tablist = document.querySelector('[role="tablist"]');
-  if (tablist) {
-    const tabs = [...tablist.querySelectorAll('[role="tab"]')];
-    const panels = tabs.map((t) => document.getElementById(t.getAttribute('aria-controls')));
-    const holdMs = 7000;
-    let current = 0, started = 0, elapsed = 0, inView = false, held = false, raf;
-
-    function select(i, focus) {
-      tabs.forEach((t, j) => {
-        const on = j === i;
-        t.setAttribute('aria-selected', String(on));
-        t.tabIndex = on ? 0 : -1;
-        panels[j].hidden = !on;
-        t.querySelector('.meter').style.transform = 'scaleX(0)';
-      });
-      panels[i].classList.remove('entering');
-      void panels[i].offsetWidth;
-      panels[i].classList.add('entering');
-      if (focus) tabs[i].focus();
-      current = i; elapsed = 0; started = performance.now();
-    }
-    function tick(now) {
-      raf = undefined;
-      if (!inView || held || reduced.matches || document.hidden) return;
-      const t = elapsed + (now - started);
-      tabs[current].querySelector('.meter').style.transform = `scaleX(${clamp(t / holdMs)})`;
-      if (t >= holdMs) select((current + 1) % tabs.length);
-      raf = requestAnimationFrame(tick);
-    }
-    function run() {
-      if (raf !== undefined) return;
-      started = performance.now();
-      raf = requestAnimationFrame(tick);
-    }
-    function pause() {
-      if (raf !== undefined) { cancelAnimationFrame(raf); raf = undefined; elapsed += performance.now() - started; }
-    }
-    tabs.forEach((t, i) => {
-      t.addEventListener('click', () => { select(i); held = true; pause(); });
-      t.addEventListener('keydown', (e) => {
-        const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-        if (!d) return;
-        e.preventDefault(); held = true; pause();
-        select((i + d + tabs.length) % tabs.length, true);
-      });
+  if (ambient.length) {
+    const ao = new IntersectionObserver((entries) => {
+      for (const entry of entries) entry.target.dataset.running = String(entry.isIntersecting && !document.hidden);
     });
-    const area = tablist.closest('section');
-    area.addEventListener('pointerenter', () => { held = true; pause(); });
-    area.addEventListener('pointerleave', () => { held = false; run(); });
-    area.addEventListener('focusin', () => { held = true; pause(); });
-    new IntersectionObserver(([entry]) => {
-      inView = entry.isIntersecting;
-      inView ? run() : pause();
-    }, { threshold: 0.3 }).observe(area);
-    document.addEventListener('visibilitychange', () => (document.hidden ? pause() : inView && run()));
-    select(0);
+    ambient.forEach((el) => ao.observe(el));
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) ambient.forEach((el) => { el.dataset.running = 'false'; });
+    });
   }
 
-  // ---------- Cursor: weiches Licht auf Karten, leichte Parallaxe der Covers ----------
-  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    document.querySelectorAll('.role').forEach((card) => card.addEventListener('pointermove', (e) => {
-      const r = card.getBoundingClientRect();
-      card.style.setProperty('--mx', `${e.clientX - r.left}px`);
-      card.style.setProperty('--my', `${e.clientY - r.top}px`);
-    }));
-    const covers = document.querySelector('.covers');
-    if (covers) {
-      covers.addEventListener('pointermove', (e) => {
-        if (reduced.matches) return;
-        const r = covers.getBoundingClientRect();
-        covers.style.setProperty('--cx', (((e.clientX - r.left) / r.width) * 2 - 1).toFixed(3));
-        covers.style.setProperty('--cy', (((e.clientY - r.top) / r.height) * 2 - 1).toFixed(3));
+  // ---------- Navigation: Schatten ab dem ersten Scroll, aktiver Abschnitt markiert ----------
+  let ticking = false;
+  const onScroll = () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      ticking = false;
+      document.body.dataset.scrolled = String(scrollY > 12);
+      checkReveals();
+    });
+  };
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll, { passive: true });
+  addEventListener('load', onScroll);
+  addEventListener('hashchange', onScroll);
+  onScroll();
+  // Nach dem Laden der Schriften verschieben sich Hoehen. Einmal nachmessen.
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(onScroll).catch(() => {});
+
+  const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
+  const targets = navLinks
+    .map((a) => ({ a, el: document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))) }))
+    .filter((t) => t.el);
+  if (targets.length) {
+    // Die Markierung haengt am Satz der gerade sichtbaren Abschnitte, nicht am letzten
+    // Ereignis. Sonst bleibt oben auf der Seite der zuletzt besuchte Punkt aktiv,
+    // obwohl gar kein Abschnitt mehr im Band liegt.
+    const visible = new Set();
+    const spy = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) visible.add(entry.target);
+        else visible.delete(entry.target);
+      }
+      const current = targets.find((t) => visible.has(t.el));
+      navLinks.forEach((a) => {
+        if (current && a === current.a) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
       });
-      covers.addEventListener('pointerleave', () => { covers.style.setProperty('--cx', 0); covers.style.setProperty('--cy', 0); });
-    }
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    targets.forEach((t) => spy.observe(t.el));
+  }
+
+  // ---------- Cursor: weiches Licht auf Karten, Halo im CTA-Band mit leichtem Nachlauf ----------
+  if (fine.matches && !reduced.matches) {
+    document.querySelectorAll('.scope article, .price').forEach((card) => {
+      card.addEventListener('pointermove', (e) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+        card.style.setProperty('--my', `${e.clientY - r.top}px`);
+      });
+    });
+
+    document.querySelectorAll('.band').forEach((band) => {
+      const halo = band.querySelector('.band-halo');
+      if (!halo) return;
+      let tx = 0, ty = 0, x = 0, y = 0, raf, inside = false;
+      const loop = () => {
+        raf = undefined;
+        x += (tx - x) * 0.12;
+        y += (ty - y) * 0.12;
+        halo.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;
+        if (inside && (Math.abs(tx - x) > 0.5 || Math.abs(ty - y) > 0.5)) raf = requestAnimationFrame(loop);
+      };
+      band.addEventListener('pointerenter', (e) => {
+        const r = band.getBoundingClientRect();
+        inside = true;
+        x = tx = e.clientX - r.left;
+        y = ty = e.clientY - r.top;
+        halo.style.transform = `translate(${x}px,${y}px)`;
+      });
+      band.addEventListener('pointermove', (e) => {
+        const r = band.getBoundingClientRect();
+        tx = e.clientX - r.left;
+        ty = e.clientY - r.top;
+        if (raf === undefined) raf = requestAnimationFrame(loop);
+      });
+      band.addEventListener('pointerleave', () => {
+        inside = false;
+        if (raf !== undefined) { cancelAnimationFrame(raf); raf = undefined; }
+      });
+    });
   }
 })();
