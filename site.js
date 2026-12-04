@@ -69,15 +69,20 @@
     .map((a) => ({ a, el: document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))) }))
     .filter((t) => t.el);
   if (targets.length) {
+    // Die Markierung haengt am Satz der gerade sichtbaren Abschnitte, nicht am letzten
+    // Ereignis. Sonst bleibt oben auf der Seite der zuletzt besuchte Punkt aktiv,
+    // obwohl gar kein Abschnitt mehr im Band liegt.
+    const visible = new Set();
     const spy = new IntersectionObserver((entries) => {
       for (const entry of entries) {
-        const hit = targets.find((t) => t.el === entry.target);
-        if (!hit) continue;
-        if (entry.isIntersecting) {
-          navLinks.forEach((a) => a.removeAttribute('aria-current'));
-          hit.a.setAttribute('aria-current', 'true');
-        }
+        if (entry.isIntersecting) visible.add(entry.target);
+        else visible.delete(entry.target);
       }
+      const current = targets.find((t) => visible.has(t.el));
+      navLinks.forEach((a) => {
+        if (current && a === current.a) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
     }, { rootMargin: '-45% 0px -50% 0px' });
     targets.forEach((t) => spy.observe(t.el));
   }
