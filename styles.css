@@ -193,12 +193,20 @@ body[data-scrolled="true"] .nav-pill{box-shadow:inset 0 1px 0 rgba(255,255,255,.
 .toolband{padding:var(--s8) 0;border-block:1px solid var(--line)}
 .toolband-inner{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:var(--s8)}
 .toolband-label{color:var(--muted);white-space:nowrap}
-/* Ruhige Zeile statt Laufband: die Stationen stehen still und sind lesbar. */
-.stations{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s5) var(--s8);margin:0;padding:0;list-style:none}
-.stations li{display:flex;align-items:center;gap:var(--s8);font:500 15px/1.2 var(--sans);color:var(--body)}
-.stations li:not(:last-child):after{content:"";width:7px;height:7px;background:var(--gradient);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:.7;flex:none}
-.stations img{height:20px;width:auto;opacity:var(--logo-opacity);filter:var(--logo-filter)}
-.stations img.brand-color{filter:none}
+.reel{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.reel-track{display:flex;width:max-content}
+.reel-track ul{display:flex;align-items:center;gap:var(--s10);margin:0;padding:0 var(--s10) 0 0;list-style:none}
+.reel-track li{display:flex;align-items:center;gap:var(--s10);font:500 16px/1 var(--sans);color:var(--body);white-space:nowrap}
+.reel-track li:after{content:"";width:7px;height:7px;background:var(--gradient);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);opacity:.7;flex:none}
+.reel-track img{height:20px;width:auto;opacity:var(--logo-opacity);filter:var(--logo-filter)}
+.reel-track img.brand-color{filter:none}
+@keyframes drift{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+/* Das Band laeuft nur, solange es sichtbar und der Tab aktiv ist. Ohne .motion steht es still. */
+.motion .reel-track{animation:drift 64s linear infinite;animation-play-state:paused}
+.motion .reel[data-running="true"] .reel-track{animation-play-state:running}
+.reel:hover .reel-track,.reel:focus-within .reel-track{animation-play-state:paused!important}
+.reel-track [aria-hidden="true"]{display:none}
+.motion .reel-track [aria-hidden="true"]{display:flex}
 @media (max-width:640px){.toolband-inner{grid-template-columns:1fr;gap:var(--s4)}}
 
 /* ---------- Ink-Flaechen ---------- */
@@ -267,6 +275,16 @@ body[data-scrolled="true"] .nav-pill{box-shadow:inset 0 1px 0 rgba(255,255,255,.
 
 
 
+/* ---------- Stimmen aus dem Sparring ---------- */
+.voices{padding:var(--s12) 0 0}
+.voices-label{margin:0 0 var(--s5);color:var(--muted)}
+.voices-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s5)}
+.voices figure{position:relative;display:grid;gap:var(--s4);margin:0;padding:clamp(24px,3vw,36px);border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface)}
+.voices figure:before{content:"";position:absolute;left:0;top:clamp(24px,3vw,36px);bottom:clamp(24px,3vw,36px);width:2px;border-radius:2px;background:var(--gradient)}
+.voices blockquote{margin:0;font:500 clamp(21px,2.2vw,28px)/1.3 var(--serif);letter-spacing:-.01em;color:var(--text)}
+.voices figcaption{font:500 12px/1.4 var(--mono);letter-spacing:.06em;color:var(--muted)}
+@media (max-width:760px){.voices-grid{grid-template-columns:1fr}}
+
 /* ---------- 01 Das kennst du ---------- */
 .pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s5)}
 .pains article{display:grid;align-content:start;gap:var(--s3);padding:clamp(22px,2.6vw,32px);border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface)}
@@ -327,6 +345,20 @@ body[data-scrolled="true"] .nav-pill{box-shadow:inset 0 1px 0 rgba(255,255,255,.
 .pod h3{margin:0 0 var(--s4)}
 .pod-cover{margin:0;border:1px solid var(--line);border-radius:var(--r-card);overflow:hidden}
 .pod-cover img{display:block;width:100%;height:auto}
+/* Der Player wird erst auf Klick von Spotify geladen. Ohne JavaScript bleibt die
+   Flaeche ein normaler Link auf die Show. */
+.pod-play{position:relative;display:block;color:inherit;text-decoration:none}
+.pod-play img{display:block;width:100%;height:auto}
+.pod-play-bar{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:var(--s4);padding:var(--s10) var(--s5) var(--s5);
+  background:linear-gradient(to top,rgba(6,7,14,.96),rgba(6,7,14,.86) 42%,transparent);color:#fff}
+.pod-play-icon{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gradient);position:relative}
+.pod-play-icon:after{content:"";position:absolute;left:13px;top:11px;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent #fff}
+.pod-play-text{display:grid;gap:1px;min-width:0}
+.pod-play-text b{font:600 14px/1.3 var(--sans)}
+.pod-play-text span{font:400 12px/1.3 var(--sans);color:rgba(255,255,255,.66)}
+.pod-play:hover .pod-play-icon{transform:scale(1.06)}
+.pod-play-icon{transition:transform var(--dur) var(--ease)}
+.pod-embed{width:100%;border:0;border-radius:var(--r-card);display:block}
 .formats{display:grid;gap:var(--s4);margin:var(--s6) 0 var(--s7);padding:var(--s5) 0 0;list-style:none;border-top:1px solid var(--line)}
 .formats li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:var(--s4);font-size:15px;color:var(--body)}
 .formats b{color:var(--text);font:600 14.5px/1.4 var(--sans)}
