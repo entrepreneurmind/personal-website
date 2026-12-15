@@ -145,6 +145,66 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/daten-sind-billig-bedeutung-ist-teuer/"/>
   </url>
   <url>
+    <loc>https://yannik-hauser.com/blog/vom-prompt-autopiloten-zur-arbeitsweise/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/vom-prompt-autopiloten-zur-arbeitsweise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/from-prompt-autopilot-to-a-way-of-working/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/vom-prompt-autopiloten-zur-arbeitsweise/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/from-prompt-autopilot-to-a-way-of-working/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/vom-prompt-autopiloten-zur-arbeitsweise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/from-prompt-autopilot-to-a-way-of-working/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/vom-prompt-autopiloten-zur-arbeitsweise/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/cognitive-offloading/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/cognitive-offloading/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/cognitive-offloading/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/e-mail-ist-selten-der-beste-ki-use-case/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/e-mail-ist-selten-der-beste-ki-use-case/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/email-is-rarely-the-best-ai-use-case/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/e-mail-ist-selten-der-beste-ki-use-case/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/email-is-rarely-the-best-ai-use-case/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/e-mail-ist-selten-der-beste-ki-use-case/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/email-is-rarely-the-best-ai-use-case/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/e-mail-ist-selten-der-beste-ki-use-case/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/ki-einfuehren-technik-recht-governance-menschen/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/ki-einfuehren-technik-recht-governance-menschen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/introducing-ai-technology-law-governance-people/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/ki-einfuehren-technik-recht-governance-menschen/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/introducing-ai-technology-law-governance-people/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/ki-einfuehren-technik-recht-governance-menschen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/introducing-ai-technology-law-governance-people/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/ki-einfuehren-technik-recht-governance-menschen/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/finding-the-right-ai-use-cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/finding-the-right-ai-use-cases/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/finding-the-right-ai-use-cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
+  </url>
+  <url>
     <loc>https://yannik-hauser.com/blog/vom-hobby-zum-ki-beruf/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/vom-hobby-zum-ki-beruf/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/from-hobby-to-ai-profession/"/>
