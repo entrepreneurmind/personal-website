@@ -205,6 +205,78 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
   </url>
   <url>
+    <loc>https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/requirements-engineering-for-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/requirements-engineering-for-ai-agents/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/requirements-engineering-for-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/bot-workflow-oder-agent/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/bot-workflow-oder-agent/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/bot-workflow-or-agent/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/bot-workflow-oder-agent/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/bot-workflow-or-agent/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/bot-workflow-oder-agent/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/bot-workflow-or-agent/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/bot-workflow-oder-agent/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/alle-benachrichtigungen-aus/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/alle-benachrichtigungen-aus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/all-notifications-off/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/alle-benachrichtigungen-aus/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/all-notifications-off/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/alle-benachrichtigungen-aus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/all-notifications-off/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/alle-benachrichtigungen-aus/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/autofahrt-als-arbeitszeit/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/autofahrt-als-arbeitszeit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/the-car-as-work-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/autofahrt-als-arbeitszeit/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/the-car-as-work-time/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/autofahrt-als-arbeitszeit/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/the-car-as-work-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/autofahrt-als-arbeitszeit/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/bei-ki-auf-dem-laufenden-bleiben/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/bei-ki-auf-dem-laufenden-bleiben/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/staying-on-top-of-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/bei-ki-auf-dem-laufenden-bleiben/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/staying-on-top-of-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/bei-ki-auf-dem-laufenden-bleiben/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/staying-on-top-of-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/bei-ki-auf-dem-laufenden-bleiben/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/zurueckblicken-und-planen/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/zurueckblicken-und-planen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/looking-back-and-planning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/zurueckblicken-und-planen/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/looking-back-and-planning/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/zurueckblicken-und-planen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/looking-back-and-planning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/zurueckblicken-und-planen/"/>
+  </url>
+  <url>
     <loc>https://yannik-hauser.com/blog/vom-hobby-zum-ki-beruf/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/vom-hobby-zum-ki-beruf/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/from-hobby-to-ai-profession/"/>

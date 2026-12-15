@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Requirements engineering for AI agents | Advantage with AI</title>
+  <meta name="description" content="Once AI starts acting, clean requirements engineering matters more. What I talked about at an IREB meetup and how I apply it myself.">
+  <link rel="canonical" href="https://yannik-hauser.com/en/blog/requirements-engineering-for-ai-agents/">
+  <link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/requirements-engineering-for-ai-agents/">
+  <link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/">
+  <link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/">
+  <!-- DEV-ONLY-START: beim Merge nach main entfernen. Grund: Entwurf auf dev.yannik-hauser.com -->
+  <meta name="robots" content="noindex,nofollow">
+  <!-- DEV-ONLY-END -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Requirements engineering for AI agents | Advantage with AI">
+  <meta property="og:description" content="Once AI starts acting, clean requirements engineering matters more. What I talked about at an IREB meetup and how I apply it myself.">
+  <meta property="og:url" content="https://yannik-hauser.com/en/blog/requirements-engineering-for-ai-agents/">
+  <meta property="og:image" content="https://yannik-hauser.com/assets/blog/requirements-engineering-fuer-ki-agenten/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Yannik Hauser">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+  (function(){var d=document.documentElement,K='yh-site-theme';
+  d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion');
+  try{var t=localStorage.getItem(K);if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}
+  function sync(){var dark=d.dataset.theme==='dark';document.querySelectorAll('.theme-toggle').forEach(function(b){b.setAttribute('aria-pressed',dark)})}
+  document.addEventListener('DOMContentLoaded',sync);
+  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.theme-toggle');if(!b)return;d.dataset.theme=d.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(K,d.dataset.theme)}catch(err){}sync()});
+  })();
+  </script>
+  <script src="/site.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Requirements engineering for AI agents", "description": "Once AI starts acting, clean requirements engineering matters more. What I talked about at an IREB meetup and how I apply it myself.", "inLanguage": "en", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "image": "https://yannik-hauser.com/assets/blog/requirements-engineering-fuer-ki-agenten/og-en.jpg", "url": "https://yannik-hauser.com/en/blog/requirements-engineering-for-ai-agents/", "mainEntityOfPage": "https://yannik-hauser.com/en/blog/requirements-engineering-for-ai-agents/", "author": {"@type": "Person", "name": "Yannik Hauser", "url": "https://yannik-hauser.com/en/", "sameAs": ["https://www.linkedin.com/in/yannikhauser"]}, "isPartOf": {"@type": "Blog", "name": "Advantage with AI", "url": "https://yannik-hauser.com/en/blog/"}, "articleSection": "AI in business", "wordCount": 656}</script>
+</head><body class="blog-page">
+  <a class="skip" href="#inhalt">Skip to content</a>
+  <header class="site-nav">
+    <div class="wrap nav-pill">
+      <a class="brand" href="/en/" aria-label="Yannik Hauser, home"><span class="mono-tile"><img src="/assets/brand/mono-white.png" alt="" width="20" height="22"></span><span class="brand-name">Yannik Hauser</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/en/">Home</a><a href="/en/#packages">Offer</a><a href="/en/blog/" aria-current="page">Blog</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="lang" href="/blog/requirements-engineering-fuer-ki-agenten/" lang="de" hreflang="de">DE</a>
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch between light and dark design" title="Switch design"><svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 1.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg></button>
+        <a class="button primary small nav-cta" href="mailto:kontakt@yannik-hauser.com?subject=AI%20sparring%20call">Let's talk</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt" class="blog-main">
+    <article class="post">
+      <header class="wrap post-head">
+        <a class="post-back" href="/en/blog/">← All articles</a>
+        <p class="eyebrow">AI in business</p>
+        <h1 class="post-title">Requirements engineering for AI agents</h1>
+        <p class="lede">Once AI starts acting, clean requirements engineering matters more. What I talked about at an IREB meetup and how I apply it myself.</p>
+        <p class="post-meta"><span>Yannik Hauser</span><span>December 31, 2026</span><span>4 min read</span></p>
+      </header>
+      <figure class="wrap blog-figure post-visual"><img src="/assets/blog/requirements-engineering-fuer-ki-agenten/title-en.webp" alt="Title visual: Requirements engineering for AI agents" width="1600" height="900" fetchpriority="high"></figure>
+      <div class="wrap post-body">
+<p>As soon as AI agents start planning, deciding and executing, "just build something smart" becomes a very expensive requirement.</p>
+<p>That's why requirements engineering is exactly what you shouldn't skip in the age of agents, even if it's tempting to think the AI will figure it out.</p>
+<h2>From AI that answers to AI that acts</h2>
+<p>In June 2026 I had the opportunity to speak at the meetup of the IREB Local Community Switzerland in Zurich about requirements engineering in the age of agentic AI. The core thesis of my talk was a shift in three stages:</p>
+<ul><li>Chat models answer questions.</li><li>Workflows execute predefined steps.</li><li>Agents pursue goals, use tools and make decisions.</li></ul>
+<figure class="blog-figure"><img src="/assets/blog/requirements-engineering-fuer-ki-agenten/stufen-en.webp" alt="From AI that answers to AI that acts" width="1600" height="900" loading="lazy" decoding="async"><figcaption>The more autonomy, the more the requirements matter.</figcaption></figure>
+<p>The more autonomy we give an AI system, the less success depends on the perfect prompt. It depends on clearly defining:</p>
+<ul><li>clear goals</li><li>the context in which the work happens</li><li>boundaries and constraints</li><li>the available tools</li><li>success criteria the result can be measured against</li></ul>
+<p>In short: prompt engineering optimises the next answer. Requirements engineering defines the desired outcome.</p>
+<h2>Why this matters especially for agents</h2>
+<p>With a chatbot you notice immediately when the answer doesn't fit, and you ask again. An agent, on the other hand, works on its own for a while. It breaks down the task, calls tools, makes intermediate decisions. An unclear requirement gets carried across many steps that way, and at the end there's a result that is technically clean and still misses the goal.</p>
+<p>Then there's the topic of boundaries. An agent that can send emails, delete data or spend money needs explicitly stated rules about what it may do without asking and what it may not. In requirements engineering we know these as non-functional requirements and constraints. With agents they become a security question. More on that in the article on <a href="/en/blog/connectors-and-security/">connectors and security</a>.</p>
+<h2>How I apply it myself</h2>
+<p>In my own projects I work with this mindset deliberately. For everything I develop with agents, my rule is: the specification comes before the code. This is called spec-driven development.</p>
+<p>In practice that means:</p>
+<ol><li>Before the agent writes a single line of code, there's a specification: goal, external behaviour, scope.</li><li>I like to write requirements in the form "WHEN a condition occurs, THE SYSTEM SHALL show this behaviour". This so-called EARS notation is unambiguous and readable for people and agents alike.</li><li>Acceptance criteria follow the Given, When, Then pattern. That makes a result checkable instead of debatable.</li><li>Every specification has a section with boundaries in three tiers: what the agent should always do without asking, what it has to ask about first, and what it must never do.</li></ol>
+<figure class="blog-figure"><img src="/assets/blog/requirements-engineering-fuer-ki-agenten/grenzen-en.webp" alt="Boundaries in three tiers for an AI agent" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Always, ask first, never: the guardrail for every specification.</figcaption></figure>
+<p>This blog was built the same way. Before the first page was built, there was a specification with requirements, test criteria and exactly such boundaries, for example that nothing goes to the live domain without my approval.</p>
+<p>That costs a bit of time at the start. Later it saves much more, because the agent far less often runs in a direction I didn't want. And if it does, it's clear whether the specification was wrong or the implementation.</p>
+<h2>Will requirements engineering matter more, or get automated?</h2>
+<p>I asked this question on LinkedIn after the meetup too. My take: both. Agents can help enormously with eliciting and phrasing requirements, for example by analysing interviews, finding contradictions or proposing acceptance criteria. The decision about what a system should and shouldn't do stays with people, though. And the more agents implement on their own, the more weight exactly that decision carries.</p>
+<p>What's your view: will agentic AI make requirements engineering more important, or automate parts of it away?</p>
+      </div>
+      <footer class="wrap post-foot">
+        <section class="post-sources">
+          <h2>Originally on LinkedIn</h2>
+          <p>This article grew out of these posts and was expanded for the blog:</p>
+          <ul><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7471132329772703745/" rel="noopener" target="_blank">Post from June 12, 2026</a></li><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7459479319690567680/" rel="noopener" target="_blank">Post from May 11, 2026</a></li></ul>
+        </section>
+        <section class="post-author">
+          <img src="/assets/portrait-card.jpg" alt="" width="96" height="120" loading="lazy">
+          <div>
+            <h2>About the author</h2>
+            <p>I'm Yannik Hauser, AI consultant at atrete and member of the extended board of SwissAI. This is where I write down how I work with AI and agents myself. If you want to tackle this for your own business, have a look at the AI sparring.</p>
+            <a class="button primary small" href="/en/#packages">See the AI sparring <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+      </footer>
+    </article>
+    <section class="wrap post-more">
+      <h2 class="post-more-title">More articles</h2>
+      <div class="post-grid">
+      <article class="post-card" data-rubric="unternehmen">
+        <a class="post-card-link" href="/en/blog/introducing-ai-technology-law-governance-people/">
+          <span class="post-card-media"><img src="/assets/blog/ki-einfuehren-technik-recht-governance-menschen/title-en.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></span>
+          <span class="post-card-body">
+            <span class="post-card-meta"><span class="rubric">AI in business</span><span>4 min read</span></span>
+            <h3 class="post-card-title">Introducing AI means bringing technology, law, governance and people together</h3>
+            <span class="post-card-desc">Shadow AI is already reality, and the legal view often joins too late. What I learned from conversations with lawyers and from practice about introducing AI properly.</span>
+          </span>
+        </a>
+      </article>
+      <article class="post-card" data-rubric="unternehmen">
+        <a class="post-card-link" href="/en/blog/finding-the-right-ai-use-cases/">
+          <span class="post-card-media"><img src="/assets/blog/die-richtigen-ki-use-cases-finden/title-en.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></span>
+          <span class="post-card-body">
+            <span class="post-card-meta"><span class="rubric">AI in business</span><span>4 min read</span></span>
+            <h3 class="post-card-title">Finding the right AI use cases</h3>
+            <span class="post-card-desc">From AI experiment to measurable impact. How companies find, sort and implement use cases so they scale.</span>
+          </span>
+        </a>
+      </article>
+      <article class="post-card" data-rubric="alltag">
+        <a class="post-card-link" href="/en/blog/staying-on-top-of-ai/">
+          <span class="post-card-media"><img src="/assets/blog/bei-ki-auf-dem-laufenden-bleiben/title-en.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></span>
+          <span class="post-card-body">
+            <span class="post-card-meta"><span class="rubric">AI in everyday work</span><span>3 min read</span></span>
+            <h3 class="post-card-title">Staying on top of AI without losing your mind</h3>
+            <span class="post-card-desc">The pace of AI feels like drinking from a firehose. How I keep informed without spending half the day on news.</span>
+          </span>
+        </a>
+      </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <span>© 2026 Yannik Hauser</span>
+      <span class="tagline">Explore. Build. Share.</span>
+      <nav class="footer-links" aria-label="More links">
+        <a href="/en/blog/">Blog</a>
+        <a href="https://www.linkedin.com/in/yannikhauser" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://open.spotify.com/show/2ludnaOLildGs1G5aaHVor" rel="noopener" target="_blank">Podcast</a>
+        <a href="/blog/requirements-engineering-fuer-ki-agenten/" lang="de" hreflang="de">Deutsch</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
