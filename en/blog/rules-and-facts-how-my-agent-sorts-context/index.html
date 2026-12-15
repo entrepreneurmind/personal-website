@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rules and facts: how my agent sorts context | Advantage with AI</title>
+  <meta name="description" content="Two types of files, three levels and one folder for reference material. This is how I keep the context for my AI agents sharp and cheap.">
+  <link rel="canonical" href="https://yannik-hauser.com/en/blog/rules-and-facts-how-my-agent-sorts-context/">
+  <link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/rules-and-facts-how-my-agent-sorts-context/">
+  <link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/">
+  <link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/">
+  <!-- DEV-ONLY-START: beim Merge nach main entfernen. Grund: Entwurf auf dev.yannik-hauser.com -->
+  <meta name="robots" content="noindex,nofollow">
+  <!-- DEV-ONLY-END -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Rules and facts: how my agent sorts context | Advantage with AI">
+  <meta property="og:description" content="Two types of files, three levels and one folder for reference material. This is how I keep the context for my AI agents sharp and cheap.">
+  <meta property="og:url" content="https://yannik-hauser.com/en/blog/rules-and-facts-how-my-agent-sorts-context/">
+  <meta property="og:image" content="https://yannik-hauser.com/assets/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Yannik Hauser">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <script>
+  (function(){var d=document.documentElement,K='yh-site-theme';
+  d.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion');
+  try{var t=localStorage.getItem(K);if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}
+  function sync(){var dark=d.dataset.theme==='dark';document.querySelectorAll('.theme-toggle').forEach(function(b){b.setAttribute('aria-pressed',dark)})}
+  document.addEventListener('DOMContentLoaded',sync);
+  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.theme-toggle');if(!b)return;d.dataset.theme=d.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem(K,d.dataset.theme)}catch(err){}sync()});
+  })();
+  </script>
+  <script src="/site.js" defer></script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Rules and facts: how my agent sorts context", "description": "Two types of files, three levels and one folder for reference material. This is how I keep the context for my AI agents sharp and cheap.", "inLanguage": "en", "datePublished": "2026-12-31", "dateModified": "2026-12-31", "image": "https://yannik-hauser.com/assets/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/og-en.jpg", "url": "https://yannik-hauser.com/en/blog/rules-and-facts-how-my-agent-sorts-context/", "mainEntityOfPage": "https://yannik-hauser.com/en/blog/rules-and-facts-how-my-agent-sorts-context/", "author": {"@type": "Person", "name": "Yannik Hauser", "url": "https://yannik-hauser.com/en/", "sameAs": ["https://www.linkedin.com/in/yannikhauser"]}, "isPartOf": {"@type": "Blog", "name": "Advantage with AI", "url": "https://yannik-hauser.com/en/blog/"}, "articleSection": "AgentOS", "wordCount": 920}</script>
+</head><body class="blog-page">
+  <a class="skip" href="#inhalt">Skip to content</a>
+  <header class="site-nav">
+    <div class="wrap nav-pill">
+      <a class="brand" href="/en/" aria-label="Yannik Hauser, home"><span class="mono-tile"><img src="/assets/brand/mono-white.png" alt="" width="20" height="22"></span><span class="brand-name">Yannik Hauser</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/en/">Home</a><a href="/en/#packages">Offer</a><a href="/en/blog/" aria-current="page">Blog</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="lang" href="/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/" lang="de" hreflang="de">DE</a>
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch between light and dark design" title="Switch design"><svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="8.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 1.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg></button>
+        <a class="button primary small nav-cta" href="mailto:kontakt@yannik-hauser.com?subject=AI%20sparring%20call">Let's talk</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inhalt" class="blog-main">
+    <article class="post">
+      <header class="wrap post-head">
+        <a class="post-back" href="/en/blog/">← All articles</a>
+        <p class="eyebrow">AgentOS</p>
+        <h1 class="post-title">Rules and facts: how my agent sorts context</h1>
+        <p class="lede">Two types of files, three levels and one folder for reference material. This is how I keep the context for my AI agents sharp and cheap.</p>
+        <p class="post-meta"><span>Yannik Hauser</span><span>December 31, 2026</span><span>5 min read</span></p>
+      </header>
+      <figure class="wrap blog-figure post-visual"><img src="/assets/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/title-en.webp" alt="Title visual: Rules and facts: how my agent sorts context" width="1600" height="900" fetchpriority="high"></figure>
+      <div class="wrap post-body">
+<p>My entire agent setup runs on two types of files. One holds rules, the other holds facts. That sounds trivial, and it still took me a while to take it seriously.</p>
+<p>This article is about how I sort context for my AI agents: which file holds what, why there are levels, and what a separate folder for reference material is good for. If you don't know yet what my AgentOS is, start with <a href="/en/blog/agentos-folder-of-text-files/">the introduction</a>.</p>
+<h2>Rulebook and memory</h2>
+<p>The rulebook describes how I want things done. For example: write in Swiss spelling. Give me one clear recommendation, not three options. Ask before you spend money. This file changes rarely.</p>
+<p>The memory file describes what is true right now. Who has which role, what got decided and why, what state a project is in. This file changes constantly.</p>
+<figure class="blog-figure"><img src="/assets/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/regeln-fakten-en.webp" alt="Rulebook and memory compared" width="1600" height="900" loading="lazy" decoding="async"><figcaption>Two file types with a different job and a different pace.</figcaption></figure>
+<p>To sort anything new, I ask two questions:</p>
+<ol><li>Does it prescribe behaviour? Words like "always", "never" or "before you do X, do Y" are the signal. Then it goes into the rulebook.</li><li>Does it describe something that could be different next month? Then it goes into memory.</li></ol>
+<p>Why does the separation matter so much to me? If you mix the two, over time you get a swamp of custom instructions nobody maintains anymore. I went through that myself, and I see it often when someone shows me their prompts. Rules should stay short and stable. Facts should grow and get corrected. Kept apart, both stay useful.</p>
+<p>By now each of these files also has a ceiling in my setup. A rulebook may be at most 200 lines long. If it grows beyond that, the detail moves into its own file and the rulebook only points to it.</p>
+<h2>Levels: why the setup scales at all</h2>
+<p>The second decision that let my setup grow was levels. There are three.</p>
+<p>Level 0 is the ground floor. It holds the rules that always apply, the memory that spans everything, and the skills I use anywhere.</p>
+<p>Level 1 are the workstations, one per area of my life: content, development, consulting, finances, health and so on. Each one has its own rules, its own memory and its own task list.</p>
+<p>Level 2 are projects. When a topic inside a workstation grows its own contacts, deadlines and scope, it gets its own folder, built like a workstation.</p>
+<figure class="blog-figure"><img src="/assets/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/ebenen-en.webp" alt="The three levels of my AgentOS" width="1600" height="900" loading="lazy" decoding="async"><figcaption>The same skeleton at every level: rules, memory, tasks, resources, skills.</figcaption></figure>
+<p>Every level carries the same skeleton: rules, memory, tasks, resources, skills. That buys me two things.</p>
+<p>First, the agent never loads everything. It loads the level the task belongs to. When I write a LinkedIn post, it doesn't need to know anything about my tax return. That keeps the context sharp and the cost low, because less text goes through the model per request.</p>
+<p>Second, a new area of my life is just a copied skeleton. After about fifteen minutes it's running.</p>
+<h2>One rule I had to enforce with myself</h2>
+<p>A fact lives at exactly one level. Everywhere else there's only a pointer to it.</p>
+<p>I learned that the hard way. As soon as I noted a detail a second time two levels up, the two copies started drifting apart. When something changed, I updated only one copy, and the agent picked the old version one time and the new one the next.</p>
+<p>My rule of thumb today: a fact belongs at the lowest level where it is fully true. What concerns only one project lives in the project. What applies to all projects of a workstation lives in the workstation. What cuts across everything lives at the top.</p>
+<h2>The folder I underestimated the most</h2>
+<p>Every level also has a folder for resources. It holds reference material the agent reads only when a specific trigger hits.</p>
+<p>In mine you'll find, for example:</p>
+<ul><li>my voice principles, so anything written in my name actually sounds like me</li><li>design systems, so a deck comes out in the right brand without me saying so every time</li><li>source material like transcripts, exports and analyses</li><li>method documents for work I want done a particular way</li></ul>
+<p>The more important half is the trigger. Next to every resource there's one line saying when to read it: "Before any text in my name." "Before building a deck." By default, nothing loads.</p>
+<p>A second rule came much later: inputs and outputs live in separate folders. Source material on one side, generated files on the other. Whatever gets replaced by a newer version moves into an archive instead of being overwritten.</p>
+<p>That looks like housekeeping. It's also exactly what stops the agent from confidently quoting a file I replaced three weeks ago.</p>
+<h2>What I take away from it</h2>
+<p>If I boil it down to one thought: context is only valuable when it's sorted. One huge prompt with everything in it feels thorough, but it makes the agent slower, more expensive and less reliable.</p>
+<p>You don't need a complete system for this. Start with two files, one for rules and one for facts, and ask yourself with every new entry which one it belongs in. The levels come by themselves once a file gets too long.</p>
+<p>I'm curious how you handle it today: do you keep your AI's rules apart from its facts, or is it all one long prompt?</p>
+      </div>
+      <footer class="wrap post-foot">
+        <section class="post-sources">
+          <h2>Originally on LinkedIn</h2>
+          <p>This article grew out of these posts and was expanded for the blog:</p>
+          <ul><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7498264475754500096/" rel="noopener" target="_blank">Post from August 26, 2026</a></li><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7496442234288967681/" rel="noopener" target="_blank">Post from August 21, 2026</a></li><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7503342714508230657/" rel="noopener" target="_blank">Post from September 9, 2026</a></li></ul>
+        </section>
+        <section class="post-author">
+          <img src="/assets/portrait-card.jpg" alt="" width="96" height="120" loading="lazy">
+          <div>
+            <h2>About the author</h2>
+            <p>I'm Yannik Hauser, AI consultant at atrete and member of the extended board of SwissAI. This is where I write down how I work with AI and agents myself. If you want to tackle this for your own business, have a look at the AI sparring.</p>
+            <a class="button primary small" href="/en/#packages">See the AI sparring <span class="arrow" aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+      </footer>
+    </article>
+    <section class="wrap post-more">
+      <h2 class="post-more-title">More articles</h2>
+      <div class="post-grid">
+      <article class="post-card" data-rubric="agentos">
+        <a class="post-card-link" href="/en/blog/skills-and-workflows/">
+          <span class="post-card-media"><img src="/assets/blog/skills-und-workflows/title-en.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></span>
+          <span class="post-card-body">
+            <span class="post-card-meta"><span class="rubric">AgentOS</span><span>5 min read</span></span>
+            <h3 class="post-card-title">Skills and workflows: the moment my agent stopped being a chat partner</h3>
+            <span class="post-card-desc">How saved workflows turn a chatbot into a co-worker, how I chain several of them together, and where I&#x27;m not yet happy with routines.</span>
+          </span>
+        </a>
+      </article>
+      <article class="post-card" data-rubric="agentos">
+        <a class="post-card-link" href="/en/blog/session-start-and-audit/">
+          <span class="post-card-media"><img src="/assets/blog/session-start-und-audit/title-en.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></span>
+          <span class="post-card-body">
+            <span class="post-card-meta"><span class="rubric">AgentOS</span><span>4 min read</span></span>
+            <h3 class="post-card-title">Session start and audit: two habits that do more than clever prompts</h3>
+            <span class="post-card-desc">Why my agent starts and ends every session the same way, how corrections become rules, and what I learned about delegating from my phone.</span>
+          </span>
+        </a>
+      </article>
+      <article class="post-card" data-rubric="start">
+        <a class="post-card-link" href="/en/blog/from-hobby-to-ai-profession/">
+          <span class="post-card-media"><img src="/assets/blog/vom-hobby-zum-ki-beruf/title-en.webp" alt="" width="1600" height="900" loading="lazy" decoding="async"></span>
+          <span class="post-card-body">
+            <span class="post-card-meta"><span class="rubric">About me</span><span>4 min read</span></span>
+            <h3 class="post-card-title">From hobby to AI profession: my path and what this blog is about</h3>
+            <span class="post-card-desc">From my first machine learning models at university through industry to AI consulting. Who&#x27;s writing here, what I learned along the way and what to expect from this blog.</span>
+          </span>
+        </a>
+      </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <span>© 2026 Yannik Hauser</span>
+      <span class="tagline">Explore. Build. Share.</span>
+      <nav class="footer-links" aria-label="More links">
+        <a href="/en/blog/">Blog</a>
+        <a href="https://www.linkedin.com/in/yannikhauser" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://open.spotify.com/show/2ludnaOLildGs1G5aaHVor" rel="noopener" target="_blank">Podcast</a>
+        <a href="/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/" lang="de" hreflang="de">Deutsch</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
