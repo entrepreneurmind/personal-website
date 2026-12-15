@@ -85,6 +85,66 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/connectors-und-sicherheit/"/>
   </url>
   <url>
+    <loc>https://yannik-hauser.com/blog/wissensmanagement-kontext-fuer-ki-agenten/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/wissensmanagement-kontext-fuer-ki-agenten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/knowledge-management-context-for-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/wissensmanagement-kontext-fuer-ki-agenten/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/knowledge-management-context-for-ai-agents/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/wissensmanagement-kontext-fuer-ki-agenten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/knowledge-management-context-for-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/wissensmanagement-kontext-fuer-ki-agenten/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/erfahrung-schlaegt-ki/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/erfahrung-schlaegt-ki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/experience-beats-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/erfahrung-schlaegt-ki/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/experience-beats-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/erfahrung-schlaegt-ki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/experience-beats-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/erfahrung-schlaegt-ki/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/wohin-geht-die-zeit-die-ki-spart/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/wohin-geht-die-zeit-die-ki-spart/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/where-does-the-time-ai-saves-go/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/wohin-geht-die-zeit-die-ki-spart/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/where-does-the-time-ai-saves-go/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/wohin-geht-die-zeit-die-ki-spart/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/where-does-the-time-ai-saves-go/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/wohin-geht-die-zeit-die-ki-spart/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/selbstbewusster-unsinn/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/selbstbewusster-unsinn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/confident-nonsense/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/selbstbewusster-unsinn/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/confident-nonsense/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/selbstbewusster-unsinn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/confident-nonsense/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/selbstbewusster-unsinn/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/daten-sind-billig-bedeutung-ist-teuer/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/daten-sind-billig-bedeutung-ist-teuer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/data-is-cheap-meaning-is-expensive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/daten-sind-billig-bedeutung-ist-teuer/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/data-is-cheap-meaning-is-expensive/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/daten-sind-billig-bedeutung-ist-teuer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/data-is-cheap-meaning-is-expensive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/daten-sind-billig-bedeutung-ist-teuer/"/>
+  </url>
+  <url>
     <loc>https://yannik-hauser.com/blog/vom-hobby-zum-ki-beruf/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/vom-hobby-zum-ki-beruf/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/from-hobby-to-ai-profession/"/>
