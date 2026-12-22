@@ -1,0 +1,31 @@
+# Veroeffentlicht Blogartikel zu ihrem Erscheinungstag (Front Matter `release`).
+# Quellen, Generator und Bilder liegen im Branch blog-source (gespiegelt aus dem AgentOS).
+# Committet ausschliesslich Blog-Dateien, die uebrige Website auf main bleibt unberuehrt.
+name: Blog release
+on:
+  schedule:
+    - cron: "5 5 * * *"   # 06:05 Zuerich im Winter, 07:05 im Sommer
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: blog-release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          ref: blog-source
+          path: _blog-source
+      - name: Erschienene Artikel bauen
+        run: |
+          TODAY=$(TZ=Europe/Zurich date +%F)
+          python3 _blog-source/tools/build_blog.py --src _blog-source/source --site . --assets-from _blog-source/assets --prod --today "$TODAY"
+          rm -rf _blog-source
+          git add -A blog en/blog assets/blog sitemap.xml
+          if git diff --cached --quiet; then echo "Nichts Neues am $TODAY"; exit 0; fi
+          git -c user.name="blog-release" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Blog release $TODAY"
+          git push origin HEAD:main
