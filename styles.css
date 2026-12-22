@@ -459,3 +459,68 @@ body[data-scrolled="true"] .nav-pill{box-shadow:inset 0 1px 0 rgba(255,255,255,.
   html{scroll-behavior:auto}
   *,*:before,*:after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+
+/* ===================== Blog "Vorteil mit AI" (specs/blog.md) =====================
+   Visuals sind transparent. Die helle Karte dahinter kommt aus diesem CSS, damit
+   sie auch im dunklen Theme lesbar bleiben. Lesebreite des Fliesstexts: 68 Zeichen. */
+.blog-main{padding-top:128px}
+@media (min-width:861px){.blog-main{padding-top:150px}}
+.blog-hero{padding:0 0 var(--s10)}
+.blog-title{font-size:clamp(44px,8vw,88px)}
+.blog-hero .lede{margin-top:var(--s5)}
+.blog-filter{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s8)}
+html:not(.js) .blog-filter{display:none}
+.filter-chip{min-height:40px;padding:8px 16px;border-radius:var(--r-pill);border:1px solid var(--line-strong);background:transparent;font:500 14px/1.2 var(--sans);color:var(--body);cursor:pointer;transition:background-color var(--dur-fast) var(--ease),color var(--dur-fast) var(--ease),border-color var(--dur-fast) var(--ease)}
+.filter-chip:hover{border-color:var(--brand);color:var(--text)}
+.filter-chip[aria-pressed="true"]{border-color:transparent;background:var(--gradient);color:#fff}
+.filter-chip:focus-visible,.post-card-link:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+
+.post-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s6);padding-bottom:var(--s16)}
+@media (max-width:1000px){.post-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.post-grid{grid-template-columns:1fr}}
+.post-card[hidden]{display:none}
+.post-card-link{display:flex;flex-direction:column;height:100%;border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface);text-decoration:none;color:inherit;overflow:hidden;transition:transform var(--dur) var(--ease),box-shadow var(--dur) var(--ease),border-color var(--dur) var(--ease)}
+.post-card-link:hover{transform:translateY(-2px);box-shadow:var(--lift);border-color:var(--line-strong)}
+.post-card-media{display:block;aspect-ratio:16/9;background:#f7f5fb;border-bottom:1px solid var(--line)}
+.post-card-media img{display:block;width:100%;height:100%;object-fit:cover}
+.post-card-body{display:grid;gap:var(--s3);padding:var(--s5) var(--s6) var(--s6)}
+.post-card-meta{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s4);font:500 12px/1.3 var(--mono);color:var(--note)}
+.post-card-meta .rubric{color:var(--brand)}
+.post-card-title{margin:0;font:600 26px/1.12 var(--serif);letter-spacing:-.01em;color:var(--text);text-wrap:balance}
+.post-card-desc{font-size:15px;line-height:1.5;color:var(--body)}
+
+.post-head{max-width:760px;padding-bottom:var(--s8)}
+.post-back{display:block;width:max-content;margin-bottom:var(--s6);font-size:14px;color:var(--body);text-decoration:none}
+.post-back:hover{color:var(--text)}
+.post-title{margin:0 0 var(--s5);font:600 clamp(38px,6vw,68px)/1.04 var(--serif);letter-spacing:-.018em;text-wrap:balance}
+.post-meta{display:flex;flex-wrap:wrap;gap:var(--s2) var(--s5);margin:var(--s6) 0 0;font:500 13px/1.3 var(--mono);color:var(--note)}
+.blog-figure{margin:0;padding:0;border-radius:var(--r-tile);background:#f7f5fb;border:1px solid var(--line);overflow:hidden}
+.blog-figure img{display:block;width:100%;height:auto}
+.blog-figure figcaption{padding:var(--s3) var(--s6) var(--s4);font-size:14px;line-height:1.45;color:#565064;background:#f7f5fb}
+.post-visual{max-width:1040px;margin-inline:auto}
+.post-body{max-width:760px;padding:var(--s12) 0 var(--s8);font-size:18px;line-height:1.7;color:var(--body)}
+.post-body p{margin:0 0 1.15em;max-width:68ch}
+.post-body h2{margin:1.9em 0 .55em;font:600 clamp(28px,3.2vw,38px)/1.12 var(--serif);letter-spacing:-.012em;color:var(--text)}
+.post-body h3{margin:1.6em 0 .4em;font:600 19px/1.3 var(--sans);color:var(--text)}
+.post-body ul,.post-body ol{margin:0 0 1.2em;padding-left:1.25em}
+.post-body li{margin:.35em 0;padding-left:.2em}
+.post-body li::marker{color:var(--brand)}
+.post-body a{color:var(--brand);text-underline-offset:3px}
+.post-body code{font:500 .86em var(--mono);padding:.12em .4em;border-radius:6px;background:var(--tint);color:var(--text)}
+[data-theme="dark"] .post-body code{background:rgba(255,255,255,.08)}
+.post-body blockquote{margin:1.6em 0;padding:.2em 0 .2em var(--s6);border-left:2px solid var(--brand)}
+.post-body blockquote p{font:500 italic 24px/1.4 var(--serif);color:var(--text)}
+.post-body .blog-figure{margin:2em 0;max-width:none}
+@media (min-width:1000px){.post-body .blog-figure{margin-left:-80px;margin-right:-80px}}
+.post-foot{max-width:760px;display:grid;gap:var(--s8);padding-bottom:var(--s16)}
+.post-sources,.post-author{padding:var(--s6);border:1px solid var(--line);border-radius:var(--r-card);background:var(--surface)}
+.post-sources h2,.post-author h2{margin:0 0 var(--s2);font:700 11px/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
+.post-sources p,.post-author p{margin:0 0 var(--s3);font-size:15px;line-height:1.55;color:var(--body)}
+.post-sources ul{margin:0;padding-left:1.1em;font-size:15px}
+.post-sources a{color:var(--text)}
+.post-author{display:grid;grid-template-columns:96px 1fr;gap:var(--s5);align-items:start}
+.post-author img{width:96px;height:120px;object-fit:cover;border-radius:12px}
+@media (max-width:520px){.post-author{grid-template-columns:1fr}.post-author img{width:72px;height:90px}}
+.post-more{border-top:1px solid var(--line);padding-top:var(--s12)}
+.post-more-title{margin:0 0 var(--s8);font:600 clamp(30px,3.6vw,42px)/1.1 var(--serif)}
+.post-more .post-grid{padding-bottom:0}

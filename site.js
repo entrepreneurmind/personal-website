@@ -128,3 +128,22 @@
     });
   }
 })();
+
+// ---------- Blog: Rubrikfilter auf der Uebersicht (specs/blog.md) ----------
+// Ohne JavaScript bleiben alle Karten sichtbar und die Knoepfe ausgeblendet (CSS).
+// Die Wahl steht in der Adresse (#rubrik-<id>), damit ein geteilter Link gefiltert oeffnet.
+(() => {
+  const chips = [...document.querySelectorAll('.filter-chip')];
+  const cards = [...document.querySelectorAll('.post-grid .post-card')];
+  if (!chips.length || !cards.length) return;
+  const apply = (id, push) => {
+    if (!chips.some((c) => c.dataset.filter === id)) id = 'all';
+    chips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.filter === id)));
+    cards.forEach((card) => { card.hidden = id !== 'all' && card.dataset.rubric !== id; });
+    if (push) history.replaceState(null, '', id === 'all' ? location.pathname : `#rubrik-${id}`);
+  };
+  chips.forEach((c) => c.addEventListener('click', () => apply(c.dataset.filter, true)));
+  const fromHash = () => apply((location.hash.match(/^#rubrik-([\w-]+)$/) || [])[1] || 'all', false);
+  addEventListener('hashchange', fromHash);
+  fromHash();
+})();
