@@ -37,6 +37,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
   </url>
   <url>
+    <loc>https://yannik-hauser.com/blog/bot-workflow-oder-agent/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/bot-workflow-oder-agent/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/bot-workflow-or-agent/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/bot-workflow-oder-agent/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/bot-workflow-or-agent/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/bot-workflow-oder-agent/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/bot-workflow-or-agent/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/bot-workflow-oder-agent/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/bei-ki-auf-dem-laufenden-bleiben/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/bei-ki-auf-dem-laufenden-bleiben/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/staying-on-top-of-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/bei-ki-auf-dem-laufenden-bleiben/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/staying-on-top-of-ai/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/bei-ki-auf-dem-laufenden-bleiben/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/staying-on-top-of-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/bei-ki-auf-dem-laufenden-bleiben/"/>
+  </url>
+  <url>
     <loc>https://yannik-hauser.com/blog/vom-hobby-zum-ki-beruf/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/vom-hobby-zum-ki-beruf/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/from-hobby-to-ai-profession/"/>
