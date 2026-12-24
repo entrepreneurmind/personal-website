@@ -25,6 +25,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/"/>
   </url>
   <url>
+    <loc>https://yannik-hauser.com/blog/selbstbewusster-unsinn/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/selbstbewusster-unsinn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/confident-nonsense/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/selbstbewusster-unsinn/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/confident-nonsense/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/selbstbewusster-unsinn/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/confident-nonsense/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/selbstbewusster-unsinn/"/>
+  </url>
+  <url>
     <loc>https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/cognitive-offloading/"/>
@@ -35,6 +47,18 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/cognitive-offloading/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/finding-the-right-ai-use-cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/finding-the-right-ai-use-cases/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/finding-the-right-ai-use-cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
   </url>
   <url>
     <loc>https://yannik-hauser.com/blog/bot-workflow-oder-agent/</loc>
