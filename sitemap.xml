@@ -49,6 +49,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
   </url>
   <url>
+    <loc>https://yannik-hauser.com/blog/ki-einfuehren-technik-recht-governance-menschen/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/ki-einfuehren-technik-recht-governance-menschen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/introducing-ai-technology-law-governance-people/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/ki-einfuehren-technik-recht-governance-menschen/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/introducing-ai-technology-law-governance-people/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/ki-einfuehren-technik-recht-governance-menschen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/introducing-ai-technology-law-governance-people/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/ki-einfuehren-technik-recht-governance-menschen/"/>
+  </url>
+  <url>
     <loc>https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/finding-the-right-ai-use-cases/"/>
@@ -59,6 +71,18 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/finding-the-right-ai-use-cases/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/die-richtigen-ki-use-cases-finden/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/requirements-engineering-for-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/requirements-engineering-for-ai-agents/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/requirements-engineering-for-ai-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/requirements-engineering-fuer-ki-agenten/"/>
   </url>
   <url>
     <loc>https://yannik-hauser.com/blog/bot-workflow-oder-agent/</loc>
