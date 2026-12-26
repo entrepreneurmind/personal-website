@@ -37,6 +37,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/selbstbewusster-unsinn/"/>
   </url>
   <url>
+    <loc>https://yannik-hauser.com/blog/daten-sind-billig-bedeutung-ist-teuer/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/daten-sind-billig-bedeutung-ist-teuer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/data-is-cheap-meaning-is-expensive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/daten-sind-billig-bedeutung-ist-teuer/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/data-is-cheap-meaning-is-expensive/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/daten-sind-billig-bedeutung-ist-teuer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/data-is-cheap-meaning-is-expensive/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/daten-sind-billig-bedeutung-ist-teuer/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/vom-prompt-autopiloten-zur-arbeitsweise/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/vom-prompt-autopiloten-zur-arbeitsweise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/from-prompt-autopilot-to-a-way-of-working/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/vom-prompt-autopiloten-zur-arbeitsweise/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/from-prompt-autopilot-to-a-way-of-working/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/vom-prompt-autopiloten-zur-arbeitsweise/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/from-prompt-autopilot-to-a-way-of-working/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/vom-prompt-autopiloten-zur-arbeitsweise/"/>
+  </url>
+  <url>
     <loc>https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/cognitive-offloading/"/>
