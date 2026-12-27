@@ -25,6 +25,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/"/>
   </url>
   <url>
+    <loc>https://yannik-hauser.com/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/rules-and-facts-how-my-agent-sorts-context/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/rules-and-facts-how-my-agent-sorts-context/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/rules-and-facts-how-my-agent-sorts-context/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/regeln-und-fakten-wie-mein-agent-kontext-sortiert/"/>
+  </url>
+  <url>
     <loc>https://yannik-hauser.com/blog/selbstbewusster-unsinn/</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/selbstbewusster-unsinn/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/confident-nonsense/"/>
@@ -71,6 +83,18 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/cognitive-offloading/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/denken-auslagern-cognitive-offloading/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/blog/e-mail-ist-selten-der-beste-ki-use-case/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/e-mail-ist-selten-der-beste-ki-use-case/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/email-is-rarely-the-best-ai-use-case/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/e-mail-ist-selten-der-beste-ki-use-case/"/>
+  </url>
+  <url>
+    <loc>https://yannik-hauser.com/en/blog/email-is-rarely-the-best-ai-use-case/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yannik-hauser.com/blog/e-mail-ist-selten-der-beste-ki-use-case/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yannik-hauser.com/en/blog/email-is-rarely-the-best-ai-use-case/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yannik-hauser.com/blog/e-mail-ist-selten-der-beste-ki-use-case/"/>
   </url>
   <url>
     <loc>https://yannik-hauser.com/blog/ki-einfuehren-technik-recht-governance-menschen/</loc>
